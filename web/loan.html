@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loan-Desk</title>
+</head>
+<body>
+    <main>
+        <h1>Loan Application</h1>
+        <form>
+            <div class="container">
+                <div class="form-name">
+                    <label for="name">Enter your Name</label>
+                    <input type="text" name="name" id="name" required>
+                </div>
+                <div class="form-email">
+                    <label for="email">Enter your Email</label>
+                    <input type="email" name="email" id="email" required>
+                </div>
+                <div class="form-range">
+                    <label for="loan-amount">Enter loan amount(₹)</label>
+                    <input type="number" id="loan-amount" name="loan-amount" min="10000" max="1000000" step="1" required>
+                </div>
+                <div class="form-loan-type">
+                    <fieldset>
+                        <legend>Select Loan type</legend>
+
+                        <div>
+                            <input type="radio" id="personal-loan" name="loan-type" value="Personal Loan" required/>
+                            <label for="personal-loan">Personal Loan</label>
+                        </div>
+
+                        <div>
+                            <input type="radio" id="education-loan" name="loan-type" value="Education Loan" required/>
+                            <label for="education-loan">Education Loan</label>
+                        </div>
+
+                        <div>
+                            <input type="radio" id="home-loan" name="loan-type" value="Home Loan" required/>
+                            <label for="home-loan">Home Loan</label>
+                        </div>
+                    </fieldset>
+                </div>
+                <div class="form-checkbox">
+                    <input type="checkbox" name="permission" id="permission" required/>
+                    <label for="permission">Allow us to Contact you through email</label>
+                </div>
+            </div>
+            <input type="submit" value="Send Request" />
+        </form>
+    </main>
+</body>
+</html>
