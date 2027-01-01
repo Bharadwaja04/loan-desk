@@ -1,0 +1,89 @@
+/* Width includes padding and border, so boxes never overflow */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 1rem;
+  background: #f3f5f8;
+  color: #1c2733;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+}
+
+/* The white card, centred on the page */
+main {
+  max-width: 30rem;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  background: #ffffff;
+  border: 1px solid #d5dbe3;
+  border-radius: 0.5rem;
+}
+
+h1 {
+  margin: 0 0 1.5rem;
+  font-size: 1.5rem;
+}
+
+/* Equal space between the questions */
+.container {
+  display: grid;
+  gap: 1.25rem;
+}
+
+/* Labels above their boxes, for these three questions only */
+.form-name label,
+.form-email label,
+.form-range label {
+  display: block;
+  margin-bottom: 0.25rem;
+  font-weight: 600;
+}
+
+/* Full-width boxes, without touching radio buttons or the checkbox */
+input[type="text"],
+input[type="email"],
+input[type="number"] {
+  width: 100%;
+  padding: 0.625rem;
+  border: 1px solid #76818e;
+  border-radius: 0.25rem;
+  font: inherit;
+}
+
+fieldset {
+  margin: 0;
+  padding: 0.75rem 1rem;
+  border: 1px solid #d5dbe3;
+  border-radius: 0.25rem;
+}
+
+legend {
+  padding: 0 0.25rem;
+  font-weight: 600;
+}
+
+input[type="submit"] {
+  width: 100%;
+  margin-top: 1.5rem;
+  padding: 0.75rem;
+  border: 0;
+  border-radius: 0.25rem;
+  background: #1a56a8;
+  color: #ffffff;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+input[type="submit"]:hover {
+  background: #123f7d;
+}
+
+/* Clear outline for people using the keyboard */
+input:focus-visible {
+  outline: 3px solid #f2a900;
+  outline-offset: 2px;
+}
